@@ -4,5 +4,12 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 
 | Rank | Member | Weeks completed | Solutions | Best streak |
 |---|---|---|---|---|
-| 🥇 | [@anya-root132](https://github.com/anya-root132) | 0 | 0 | 0 |
-| 🥈 | [@DR-1300](https://github.com/DR-1300) | 0 | 0 | 0 |
+| 🥇 | [@DR-1300](https://github.com/DR-1300) | 1 | 10 | 1 |
+| 🥈 | [@anya-root132](https://github.com/anya-root132) | 0 | 0 | 0 |
+| 🥉 | [@asmitachaki02-astrotech](https://github.com/asmitachaki02-astrotech) | 0 | 0 | 0 |
+| 4 | [@deepthidongre](https://github.com/deepthidongre) | 0 | 0 | 0 |
+| 5 | [@jayathiAravapalli](https://github.com/jayathiAravapalli) | 0 | 0 | 0 |
+| 6 | [@jeanne-22](https://github.com/jeanne-22) | 0 | 0 | 0 |
+| 7 | [@nabamd](https://github.com/nabamd) | 0 | 0 | 0 |
+| 8 | [@saach-ii](https://github.com/saach-ii) | 0 | 0 | 0 |
+| 9 | [@vasavisalvankar-beep](https://github.com/vasavisalvankar-beep) | 0 | 0 | 0 |
